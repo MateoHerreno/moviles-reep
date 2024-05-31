@@ -1,52 +1,38 @@
-#pe{
-    border-radius: 90px;
-    width: 400px;
-    height: 600px;
-}
-
-
-.fas{
-    width: 200px;
-    border-radius: 0%;
-    background-color: white;
-    color: black;
-    
-}
-
 button{
-    width: 400px;
-    border-radius: 20%;
-    background-color:#cea322;
+    border-radius: 15%;
+}
+.completo_nav{ /*estos son los settings de los btns nav */
+    margin-left: 11%;
+    margin-top: 20%;
+}
+.divisor{
+    background-color: #CA2141;
+    height:15%;
+    width: 100%;    
+    margin-top: 50%;
+}
+.img_usuario{
+    border-radius: 100%;
+    width: 30%;
+    margin-top: 35%;
+    margin-left: 35%;
 }
 
 
-.fas{
-    width: 200px;
-    border-radius: 0%;
-    background-color:white;
+.centrado{
     color: black;
-    
-}
-
-label{
-    color:rgb(0, 0, 0);
-    font-size: 14px;
-}
-
-button{
-    font-size: 13px;
-    width: 350px;
-
-}
-
-#container{
-    background-color: rgb(255, 255, 255);
-    border-radius: 20%;
-    border-width: 2;
-    height: 1400px;
-    padding: 50px;
-    border-color: black;
     text-align: center;
-
-
+}
+.centrado_titulo{
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 20%;
+    margin-top: 5%;
+}
+.centrado_sesion{
+    margin-top: 25%;
+    text-align: center;
+    color: #CA2141;
 }
